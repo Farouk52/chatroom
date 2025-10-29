@@ -67,27 +67,8 @@ The system consists of two parts:
    Thanks for using the chatroom.
    ```
 
----
-
-## 🧰 Requirements
-- **Go 1.19+**
-- Internet connection (for GitHub push)
-- RPC communication enabled (default port `:1234`)
-
----
-
-## 📦 GitHub Submission
-
-Please submit a link to your **[GitHub repository](https://github.com/Farouk52/chatroom.git)** that includes:
-- `server.go`
-- `client.go`
-- `README.md`
-- A link to your **[recording (Running Project.mp4)](https://drive.google.com/drive/u/1/folders/1Q0LCS7PXsg7d880BKzn_Aol0HOL_kCsx)** inside this README file.
-
----
-
 ## 🎥 Demo Video
-[▶️ Watch Demo Video on Google Drive](https://drive.google.com/drive/u/1/folders/1Q0LCS7PXsg7d880BKzn_Aol0HOL_kCsx)
+[▶️ Watch Demo Video on Google Drive](https://drive.google.com/file/d/1uv0In-UE0wC-i4BEUrlt--TvHy9NQsce/view?usp=sharing)
 
 ---
 
